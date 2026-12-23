@@ -4,6 +4,8 @@
 
 **Watch the films on your Android phone, or on an SSD plugged into it, on any other device. Nothing is copied, and the other device only needs a browser.**
 
+<p align="center"><a href="https://github.com/aetemsy/Kino/releases/latest/download/Kino.apk"><img src="docs/download.svg" width="300" alt="Download Kino.apk"></a><br>Android 12 or newer · <a href="https://github.com/aetemsy/Kino/releases">all versions</a></p>
+
 **English** · [Deutsch](#deutsch)
 
 Kino turns an Android phone into a small private streaming server for your own films. Tap one button, scan a QR code with a tablet,
@@ -40,11 +42,12 @@ player that is built for long films, pauses and shaky Wi-Fi.
 
 ### Getting started
 
-You need a phone with Android 12 or newer. There is no ready-made download here yet, so [build the app](#building) first.
+You need a phone with Android 12 or newer.
 
-1. Open Kino and choose what to share: turn on **Videos on this device**, or tap **Add folder or SSD**.
-2. Tap the big shape. Kino is now on.
-3. Tap **QR code** and scan it with the other device. You are signed in right away. Or open the address shown in the app and type the password.
+1. On the phone, download **[Kino.apk](https://github.com/aetemsy/Kino/releases/latest/download/Kino.apk)** and open it. Android asks once whether your browser may install apps, and may warn about an unknown developer.
+2. Open Kino and choose what to share: turn on **Videos on this device**, or tap **Add folder or SSD**.
+3. Tap the big shape. Kino is now on.
+4. Tap **QR code** and scan it with the other device. You are signed in right away. Or open the address shown in the app and type the password.
 
 Both devices must be on the same Wi-Fi. Without Wi-Fi, turn on the phone's hotspot and connect the other device to it.
 
@@ -154,11 +157,12 @@ Server-Einstellungen, und ein Player, der für lange Filme, Pausen und wackliges
 
 ### Einrichten
 
-Du brauchst ein Handy mit Android 12 oder neuer. Einen fertigen Download gibt es hier noch nicht, [baue die App](#bauen) also zuerst.
+Du brauchst ein Handy mit Android 12 oder neuer.
 
-1. Kino öffnen und auswählen, was du freigeben willst: **Videos auf diesem Gerät** einschalten oder **Ordner oder SSD hinzufügen** antippen.
-2. Auf die große Form tippen. Kino ist jetzt an.
-3. **QR-Code** antippen und mit dem anderen Gerät scannen. Du bist sofort angemeldet. Oder die Adresse aus der App öffnen und das Passwort eingeben.
+1. Auf dem Handy **[Kino.apk](https://github.com/aetemsy/Kino/releases/latest/download/Kino.apk)** herunterladen und öffnen. Android fragt einmal, ob der Browser Apps installieren darf, und warnt eventuell vor einem unbekannten Entwickler.
+2. Kino öffnen und auswählen, was du freigeben willst: **Videos auf diesem Gerät** einschalten oder **Ordner oder SSD hinzufügen** antippen.
+3. Auf die große Form tippen. Kino ist jetzt an.
+4. **QR-Code** antippen und mit dem anderen Gerät scannen. Du bist sofort angemeldet. Oder die Adresse aus der App öffnen und das Passwort eingeben.
 
 Beide Geräte müssen im selben WLAN sein. Ohne WLAN schaltest du den Hotspot des Handys ein und verbindest das andere Gerät damit.
 
